@@ -1,4 +1,4 @@
-# Wyrmwild
+# Wyrmdread
 
 Hatch. Hunt. Grow. Become a legend, and survive it.
 
