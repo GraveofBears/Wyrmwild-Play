@@ -1,0 +1,35 @@
+# 0.9 | 26 December 2026 | Dens to find
+get https://github.com/GraveofBears/Wyrmwild-Play/releases/latest
+- Dens to find: more than 200 lie across the island and on the sea floor around it, none of them marked. Some are open, others are hidden behind stones, vines, ice or sea weed. Hold E to clear the way, and settle with N.
+- Light your den with crystals, ice, glowing mushrooms, fire pits and glowing sea rocks, up to eight at once. Three stones and a log make a fire pit. A stone beside coral begins to glow.
+- Three logs make a stash for whatever you want to keep, and for meat that will not rot. Your family can eat from it.
+- An outline shows where the thing in your jaws would stand. Turn it with the mouse wheel, and stack stones and logs.
+- Digging is gone. Homes you dug have closed up again, but the nest and everything you planted are still there.
+- Your land grows with your fame, from 40 m to 150 m, and never shrinks. Bones keep rivals away.
+- Flowers bring butterflies, rabbits and deer that are not afraid of you, and a rich garden brings druids with a blessing.
+- Dens lie in the land itself: in forest hills, snowy mountains, desert slopes and under the sea.
+- Dive straight into the sea and out again without losing your speed: look down to plunge, look up to burst back into the air.
+- Friends can have a den of their own, and nobody else can touch your garden.
+- Cave entrances have no more gaps in the rock.
+- Every dragon can now fight from a distance. The seven kinds without breath hurl something instead: molten rock, bog mud, ice shards, sand, stones, thorns or barbs. It is on the same button as breath, flies in an arc and reaches further, but you have to aim it.
+- Every pair of dragons has fought again, and the weakest kinds are stronger.
+- Dragons on the ground throw back at one hovering over them, so keep moving.
+- Tap E to put down whatever is in your jaws. The same key that takes it now drops it.
+- Wing beats are softer and carry less far, and the wind is quieter when you glide.
+- Hiding places are no longer marked on the compass bar. Finding one is up to you.
+- An island server for one to ten players: a program of its own that keeps the world. Everybody hatches in the homeland of their own kind, with their own mother, nest and pack.
+- Up to three friends can join your own island at once.
+- Version numbers and these patch notes, and a notice when a newer desktop version is out.
+# 0.8 | 25 December 2026 | A home of your own
+- A garden outside your home: flowers, moss, vines, ferns and trees, each in the lands where it grows.
+- Slower, clearer fights. Enemies keep their distance, circle, show the blow before it comes, and draw off again.
+- Air fights are passes and turns rather than a tangle, and hunting in water is easier.
+- The browser version keeps its detail when you play for a long time.
+# 0.7 | 25 December 2026 | A living island
+- Sea dragons with fins that swim like it, tails that follow every turn, and smoother flight.
+- Fireflies, northern lights and glowing nights.
+- Footsteps that suit the ground, trees that crackle before they fall, and icons on the compass bar.
+# 0.6 | 25 December 2026 | Guardian or tyrant
+- Two paths, and a world that remembers which one you walk.
+- Rivers, waterfalls with caves behind them, frozen halls, wrecks and reefs.
+- Colours for your dragon, your own key bindings, and controllers.
