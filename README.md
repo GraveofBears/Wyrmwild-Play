@@ -2,6 +2,8 @@
 
 <p align="center"><a href="https://graveofbears.github.io/Wyrmwild-Play/"><img src="itch/button_play.png" width="49%" alt="Play in your browser"></a> <a href="https://github.com/GraveofBears/Wyrmwild-Play/releases/latest"><img src="itch/button_windows.png" width="49%" alt="Download for Windows"></a></p>
 
+<p align="center"><a href="https://github.com/GraveofBears/Wyrmwild-Play/releases/latest/download/wyrmdread-server.zip"><img src="itch/button_server.png" width="49%" alt="Download the server"></a></p>
+
 <p align="center"><strong>You start as an egg. Try to end as a legend.</strong></p>
 
 <p align="center">Hatch small, hungry and on everyone's menu. Hunt, grow, fly and burn your way up through a huge wild world that fights back.</p>
@@ -67,6 +69,20 @@
 <p align="center"><picture><source media="(prefers-color-scheme: light)" srcset="itch/light_title_controls.png"><img src="itch/title_controls.png" alt="Controls"></picture></p>
 
 <p align="center"><img src="itch/controls.png" alt="WASD move, mouse look, Space jump, fly and climb, C sink or hide, left click bite, right click breathe, Shift run, E eat and drink, Q sense, R roar, F call, M map, N build a nest, Y carry and plant"></p>
+
+<p align="center"><img src="itch/divider.png" alt=""></p>
+
+<p align="center"><picture><source media="(prefers-color-scheme: light)" srcset="itch/light_title_server.png"><img src="itch/title_server.png" alt="Host an island"></picture></p>
+
+<p align="center">A small Windows program that keeps an island for <strong>one to ten players</strong>, so nobody has to host. Come back later and your dragon is where you left it.</p>
+
+<p align="center"><a href="https://github.com/GraveofBears/Wyrmwild-Play/releases/latest/download/wyrmdread-server.zip"><img src="itch/button_server.png" width="49%" alt="Download the server"></a></p>
+
+1. Unzip it and run `WyrmdreadServer.exe`. The first start takes a minute or so. It then shows an address and an eight-figure code.
+2. Everybody picks **Join a friend** in the Windows game, chooses a dragon, and types that address and code.
+3. Type `stop` to save and close. The island is also saved every two minutes.
+
+Friends outside your home need a private network app, or TCP port 28415 forwarded to the server's computer. Everybody needs the same version of the game.
 
 <p align="center"><img src="itch/divider.png" alt=""></p>
 
