@@ -1,5 +1,15 @@
-# 0.9 | 26 December 2026 | Dens to find
+# 0.9.1 | 26 December 2026 | Calmer skies, better air fights
 get https://github.com/GraveofBears/Wyrmwild-Play/releases/latest
+- The high winds are gone. Nothing pulls you off course in the air any more. Sea currents still carry swimmers.
+- Flying is a little faster for every dragon.
+- Fights between two frost dragons, or two fire dragons, now come to an end. Their own element used to do nothing to them at all; now it hurts them, only less.
+- Wounds hardly heal while a fight is still going on, for you and for them.
+- A dragon of your own kind that attacks you can be hurt by your breath.
+- Breath reaches further, most of all for small dragons, and it hits any part of the body it touches, not only the middle.
+- Health, bites and breath are evened out across all 27 kinds, so that size alone no longer decides a fight. Burns do less over time.
+- The rivers above and below the waterfalls are now drawn like the rest of the water: clear at the banks, deep in the middle, with reflections. Where they run steep they break over ledges into white rapids.
+- Dragons in the air no longer circle each other for ever: after a few seconds one of them turns in to attack.
+# 0.9 | 26 December 2026 | Dens to find
 - Dens to find: more than 200 lie across the island and on the sea floor around it, none of them marked. Some are open, others are hidden behind stones, vines, ice or sea weed. Hold E to clear the way, and settle with N.
 - Light your den with crystals, ice, glowing mushrooms, fire pits and glowing sea rocks, up to eight at once. Three stones and a log make a fire pit. A stone beside coral begins to glow.
 - Three logs make a stash for whatever you want to keep, and for meat that will not rot. Your family can eat from it.
