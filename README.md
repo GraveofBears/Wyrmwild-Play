@@ -4,6 +4,8 @@
 
 <p align="center"><a href="https://github.com/GraveofBears/Wyrmwild-Play/releases/latest/download/wyrmdread-server.zip"><img src="itch/button_server.png" width="49%" alt="Download the server"></a></p>
 
+<p align="center"><strong><a href="https://discord.gg/UbJSJf5pb7">Join the Wyrmdread Discord</a></strong> · Find a flight crew, share your den or sign up for playtests.</p>
+
 <p align="center"><strong>You start as an egg. Try to end as a legend.</strong></p>
 
 <p align="center">Hatch small, hungry and on everyone's menu. Hunt, grow, fly and burn your way up through a huge wild world that fights back.</p>
