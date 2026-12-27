@@ -1,0 +1,61 @@
+name: Wyrmdread updates
+on:
+  push:
+    branches: ['**']
+    paths-ignore: ['.github/workflows/wyrmdread-updates.yml']
+  release:
+    types: [published]
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  discord:
+    if: github.event_name != 'push' || !github.event.deleted
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    steps:
+      - name: Post a text-only update
+        env:
+          DISCORD_WEBHOOK: ${{ secrets.WYRMDREAD_DISCORD_UPDATES }}
+        shell: python
+        run: |
+          import json, os, re, urllib.request
+          from urllib.parse import quote
+
+          with open(os.environ['GITHUB_EVENT_PATH'], encoding='utf-8') as f:
+              event = json.load(f)
+          repo = 'https://github.com/GraveofBears/Wyrmwild-Play'
+
+          def title(value):
+              line = (value or '').partition('\n')[0]
+              line = re.sub(r'https?://\S+', '', line, flags=re.I)
+              line = re.sub(r'[^\w .,!?():+/–—’\x27-]', '', line)
+              return ' '.join(line.split())[:160].strip() or 'Game update'
+
+          kind = os.environ['GITHUB_EVENT_NAME']
+          if kind == 'release':
+              release = event['release']
+              tag = quote(release['tag_name'], safe='')
+              text = f"**{title(release.get('name') or release['tag_name'])}**\n[Patch notes and downloads](<{repo}/releases/tag/{tag}>)"
+          elif kind == 'push':
+              commits = event.get('commits') or []
+              head = event.get('head_commit') or {}
+              summary = title(head.get('message'))
+              more = f' (+{len(commits)-1} more)' if len(commits) > 1 else ''
+              url = repo + '/commit/' + event['after']
+              if len(commits) > 1 and event['before'].strip('0'):
+                  url = repo + '/compare/' + event['before'] + '...' + event['after']
+              text = f'**{summary}**{more}\n[View changes](<{url}>)'
+          else:
+              text = f'**Wyrmdread · Update links**\n[Play in your browser](<https://graveofbears.github.io/Wyrmwild-Play/>) · [Latest patch notes and downloads](<{repo}/releases/latest>)'
+
+          payload = dict(content=text, flags=4, allowed_mentions={'parse': []})
+          url = os.environ['DISCORD_WEBHOOK'] + '?wait=true'
+          request = urllib.request.Request(url, json.dumps(payload).encode(),
+              {'Content-Type': 'application/json', 'User-Agent': 'Wyrmdread-Updates/1.0'})
+          with urllib.request.urlopen(request, timeout=20) as response:
+              message = json.load(response)
+          if message.get('embeds') or message.get('attachments') or message.get('mention_everyone'):
+              raise RuntimeError('Expected a text-only Discord message')
+          print('Discord accepted the text-only post', message['id'])
