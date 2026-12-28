@@ -1,5 +1,36 @@
+# 0.10 | 27 December 2026 | One island for all of you
+get https://graveofbears.github.io/Wyrmwild-Play/
+- You are born for real now. You lie in the egg, see the land through the shell, and push your way out. Your mother waits, and you can take your time to choose your own name.
+- Nests are wide woven bowls now, and eggs are as large as the young that curl up inside. When the shell falls apart you open your eyes, and get up.
+- A new page to choose your dragon: all 27 faces, a map that flies to where each one hatches, how hard that beginning is and why, and colours that light up on the dragon.
+- Every dragon has new eyes, with proper lids.
+- Up to nine friends can come to your island, and it is one world for everybody: the same hour, the same weather and lightning, the same stories, castles and sieges.
+- Three doors on the title screen: Play alone, Host and Join. Join shows the islands in your home, and the ones you have been to. P shows who is on yours.
+- Bring one of your own dragons along when you visit a friend. It goes on there next time where you left it.
+- Small guests have a childhood too: lessons, games and shiny things of their own. Hunters and armies come for each of you in turn, not only for the host.
+- Up to twelve lives lie side by side, each with a living picture and three earlier hours to go back to. No new life takes the place of an old one.
+- A new map: from the whole island down to a single house. Choose what it shows, and see your friends on it.
+- A journal (J) that writes itself: things to aim for, your life so far, everybody you have met, and nearly seventy deeds.
+- Nine stories that begin by themselves and can end in many ways, and six great ends for a long life. The hall of ancestors remembers every dragon you were.
+- A castle you take is yours to hold, with people in it. Somebody will want it back.
+- Gold is good for something: scales of iron, stairs to your hoard, songs, peace for three days, a crown for your mate, and more.
+- Take prey on the wing. Fly low and fast, and your feet close round it. Carry it, drop it, throw it, or bring it home to your young.
+- Stop in the air, roll and loop: tap a direction twice. Your pack flies in formation and does the same.
+- Everybody has a day of their own. Villagers work, eat and sleep, herds go to drink, travellers camp by the road, and birds rise before you.
+- They have to notice you first. Creep, use tall grass and hills, and watch the eye over their heads.
+- Sleep passes the night. With friends, everybody has to lie down.
+- Your family drinks and eats by itself, and runs from fire with you.
+- Fire, frost, acid and water change what they touch: straw burns from where you lit it, ice grows on scales, and snow keeps your tracks.
+- On Windows the island looks new from the ground up: trees, grass, skin, fur, water, clouds and light. Four levels under Settings, from Low to Ultra.
+- Each animal has a body of its own, with male, female and young.
+- Birds, frogs, whales, dogs, water and fire are real recordings now.
+- An editor (F8, Windows only): build on your island, shape its ground, turn its numbers, alone or with friends.
+- The game starts in two or three seconds after the first time.
+- A log no longer gets stuck in your jaws when your home is full, and treasures find room beside the heap in narrow dens.
+- Hydras fight with all three heads, one after another. Claws rake down like a cat's.
+- Flying at full speed, a dragon tucks in its legs and lets its tail stream out behind.
+- Your tail strikes only when you press its key, and a quick childhood no longer runs on into old age.
 # 0.9.1 | 26 December 2026 | Calmer skies, better air fights
-get https://github.com/GraveofBears/Wyrmwild-Play/releases/latest
 - The high winds are gone. Nothing pulls you off course in the air any more. Sea currents still carry swimmers.
 - Flying is a little faster for every dragon.
 - Fights between two frost dragons, or two fire dragons, now come to an end. Their own element used to do nothing to them at all; now it hurts them, only less.

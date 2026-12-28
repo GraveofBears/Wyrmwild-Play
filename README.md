@@ -1,10 +1,8 @@
 <p align="center"><a href="https://graveofbears.github.io/Wyrmwild-Play/"><img src="itch/banner.png" alt="Wyrmdread. Hatch. Hunt. Grow. Become a legend, and survive it."></a></p>
 
-<p align="center"><a href="https://graveofbears.github.io/Wyrmwild-Play/"><img src="itch/button_play.png" width="49%" alt="Play in your browser"></a> <a href="https://github.com/GraveofBears/Wyrmwild-Play/releases/latest"><img src="itch/button_windows.png" width="49%" alt="Download for Windows"></a></p>
+<p align="center"><a href="https://graveofbears.github.io/Wyrmwild-Play/"><img src="itch/button_play.png" width="49%" alt="Play in your browser"></a></p>
 
-<p align="center"><a href="https://github.com/GraveofBears/Wyrmwild-Play/releases/latest/download/wyrmdread-server.zip"><img src="itch/button_server.png" width="49%" alt="Download the server"></a></p>
-
-<p align="center"><strong><a href="https://discord.gg/UbJSJf5pb7">Join the Wyrmdread Discord</a></strong> · Find a flight crew, share your den or sign up for playtests.</p>
+<p align="center"><strong>Wyrmdread is in testing.</strong> <a href="https://discord.gg/UbJSJf5pb7">Join our Discord</a> to test the web version and tell us what breaks or feels off. It really helps!</p>
 
 <p align="center"><strong>You start as an egg. Try to end as a legend.</strong></p>
 
@@ -40,7 +38,7 @@
 
 <p align="center"><picture><source media="(prefers-color-scheme: light)" srcset="itch/light_title_kingdom.png"><img src="itch/title_kingdom.png" alt="Take the kingdom"></picture></p>
 
-<p align="center"><img src="itch/kingdom.png" alt="Villages and farms, burning houses, castles that shoot back, and a throne room full of gold"></p>
+<p align="center"><img src="itch/kingdom.png" alt="Villages and farms, burning houses, castles that shoot back, and a dragon wearing a stolen crown"></p>
 
 <p align="center">Be a <strong>guardian</strong> the people bring gifts to, or a <strong>tyrant</strong> they pay to go away. Drive hunters off another dragon and its whole kind will respect you. Both paths can make you rich.</p>
 
@@ -74,27 +72,11 @@
 
 <p align="center"><img src="itch/divider.png" alt=""></p>
 
-<p align="center"><picture><source media="(prefers-color-scheme: light)" srcset="itch/light_title_server.png"><img src="itch/title_server.png" alt="Host an island"></picture></p>
-
-<p align="center">A small Windows program that keeps an island for <strong>one to ten players</strong>, so nobody has to host. Come back later and your dragon is where you left it.</p>
-
-<p align="center"><a href="https://github.com/GraveofBears/Wyrmwild-Play/releases/latest/download/wyrmdread-server.zip"><img src="itch/button_server.png" width="49%" alt="Download the server"></a></p>
-
-1. Unzip it and run `WyrmdreadServer.exe`. The first start takes a minute or so. It then shows an address and an eight-figure code.
-2. Everybody picks **Join a friend** in the Windows game, chooses a dragon, and types that address and code.
-3. Type `stop` to save and close. The island is also saved every two minutes.
-
-Friends outside your home need a private network app, or TCP port 28415 forwarded to the server's computer. Everybody needs the same version of the game.
-
-<p align="center"><img src="itch/divider.png" alt=""></p>
-
-<p align="center"><picture><source media="(prefers-color-scheme: light)" srcset="itch/light_title_versions.png"><img src="itch/title_versions.png" alt="Which version?"></picture></p>
-
 <p align="center"><strong>In the browser:</strong> <a href="https://graveofbears.github.io/Wyrmwild-Play/">play it here</a>. Best on a computer with a proper graphics card, in Chrome, Edge or Firefox. The first start downloads about 50 MB and takes under a minute. It needs a mouse and keyboard, or a controller, so phones and tablets are not supported.</p>
 
-<p align="center"><strong>On Windows:</strong> <a href="https://github.com/GraveofBears/Wyrmwild-Play/releases/latest">the download</a> looks better, runs faster, and friends can join you. There is also a small server program for an island of up to ten players. Unzip the game and run Wyrmdread.exe. If Windows does not know the publisher, choose "More info", then "Run anyway".</p>
+<p align="center"><strong>Still in development:</strong> graphics are reduced in the browser, and there will be bugs. <a href="https://discord.gg/UbJSJf5pb7">Join our Discord</a> to report them, ask questions and hear what is new.</p>
 
-<p align="center"><strong>What is new:</strong> the patch notes are on the <a href="https://github.com/GraveofBears/Wyrmwild-Play/releases">releases page</a>, and on the title screen of the game.</p>
+<p align="center"><strong>What is new:</strong> the patch notes are on the title screen of the game.</p>
 
 <p align="center"><img src="itch/divider.png" alt=""></p>
 
