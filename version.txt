@@ -3,7 +3,8 @@ get https://graveofbears.github.io/Wyrmwild-Play/
 - You are born for real now. You lie in the egg, see the land through the shell, and push your way out. Your mother waits, and you can take your time to choose your own name.
 - Nests are wide woven bowls now, and eggs are as large as the young that curl up inside. When the shell falls apart you open your eyes, and get up.
 - A new page to choose your dragon: all 27 faces, a map that flies to where each one hatches, how hard that beginning is and why, and colours that light up on the dragon.
-- Every dragon has new eyes, with proper lids.
+- Every dragon has new eyes, with proper lids. They close cleanly on every kind now.
+- When you look out of the egg you see your mother's whole face, not only her eye. No dragon stays missing on the page where you choose: while one is still being made, the page says so.
 - Up to nine friends can come to your island, and it is one world for everybody: the same hour, the same weather and lightning, the same stories, castles and sieges.
 - Three doors on the title screen: Play alone, Host and Join. Join shows the islands in your home, and the ones you have been to. P shows who is on yours.
 - Bring one of your own dragons along when you visit a friend. It goes on there next time where you left it.
