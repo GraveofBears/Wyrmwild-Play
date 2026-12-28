@@ -1,3 +1,13 @@
+# 0.10.1 | 28 December 2026 | Family and flight
+get https://graveofbears.github.io/Wyrmwild-Play/
+- Your family leaves you half of a kill you bring home. You can choose from every heir, and the choice is kept as soon as you die.
+- More small caves in the caldera, meadows and swamp. On the map, brown cave marks show dry entrances and blue ones show underwater shelters.
+- Pools ripple like lake water and fade into the mist with their banks.
+- Rock shelters you from a dragon's breath. Fire in a cavern no longer burns the hillside above.
+- Dragons settle into a landing, follow through on attacks and carry their young more gently. Wyrms bend over stones.
+- A newborn that walks into its mother's side goes round her instead of being held up.
+- A server finishes interrupted saves when it starts again. The browser warns you if it cannot read or keep your lives.
+
 # 0.10 | 27 December 2026 | One island for all of you
 get https://graveofbears.github.io/Wyrmwild-Play/
 - You are born for real now. You lie in the egg, see the land through the shell, and push your way out. Your mother waits, and you can take your time to choose your own name.
