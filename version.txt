@@ -1,3 +1,8 @@
+# 0.10.2 | 28 December 2026 | Steadier on their feet
+get https://graveofbears.github.io/Wyrmwild-Play/
+- Lungs walk and run with their hips over their feet. The belly and the tail still wind.
+- In the air and in the water every dragon lays its hind legs beside its tail, and they follow it round a bend instead of sinking into it.
+
 # 0.10.1 | 28 December 2026 | Family and flight
 get https://graveofbears.github.io/Wyrmwild-Play/
 - Your family leaves you half of a kill you bring home. You can choose from every heir, and the choice is kept as soon as you die.
