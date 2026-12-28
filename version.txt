@@ -30,6 +30,7 @@ get https://graveofbears.github.io/Wyrmwild-Play/
 - A log no longer gets stuck in your jaws when your home is full, and treasures find room beside the heap in narrow dens.
 - Hydras fight with all three heads, one after another. Claws rake down like a cat's.
 - Flying at full speed, a dragon tucks in its legs and lets its tail stream out behind.
+- Hunger and thirst run down more slowly, and small prey counts: a rabbit or a fish is a real bite even for the largest dragon. Sea dragons no longer get thirsty in the sea, and everybody drinks a little while swimming in a lake.
 - A newborn no longer gets stuck against its mother on its first steps.
 - Water is never far now: small pools lie all over the dry lands, and every lake can be drunk from, also those near the coast. Plants, fresh meat and fish quench some thirst, a cactus most of all, and rain can be drunk. When you are thirsty, the bar at the top shows the nearest water.
 - Your tail strikes only when you press its key, and a quick childhood no longer runs on into old age.
