@@ -8,7 +8,7 @@
 
 <p align="center">Hatch small, hungry and on everyone's menu. Hunt, grow, fly and burn your way up through a huge wild world that fights back.</p>
 
-<p align="center"><img src="itch/gameplay.gif" alt="A dragon flies over a castle, then hovers over a village breathing fire"></p>
+<p align="center"><img src="itch/gameplay.gif" alt="A dragon flies over a lake, a sand wyrm bursts out of the desert, an ice legend wakes among crystals, and a dragon breathes fire on a village"></p>
 
 <p align="center"><picture><source media="(prefers-color-scheme: light)" srcset="itch/light_title_grow.png"><img src="itch/title_grow.png" alt="Grow up dangerous"></picture></p>
 
