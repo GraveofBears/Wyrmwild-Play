@@ -40,7 +40,7 @@
 
 <p align="center"><img src="itch/kingdom.png" alt="Villages and farms, burning houses, castles that shoot back, and a dragon wearing a stolen crown"></p>
 
-<p align="center">Be a <strong>guardian</strong> the people bring gifts to, or a <strong>tyrant</strong> they pay to go away. Drive hunters off another dragon and its whole kind will respect you. Both paths can make you rich.</p>
+<p align="center">Be a <strong>guardian</strong> the people bring gifts to, or a <strong>tyrant</strong> they pay to go away. Drive hunters off another dragon and its whole kind will respect you, or join a raider and share the gold. Both paths have goals of their own, and both can make you rich.</p>
 
 <p align="center"><strong>Find a den</strong> in a forest hill, a snowy mountain, a desert slope or under the sea, and make it yours. Light it with crystals and fire, hang vines over the entrance, sow flowers out front, and let your hoard sleep safe inside.</p>
 
@@ -76,7 +76,7 @@
 
 <p align="center"><strong>Still in development:</strong> graphics are reduced in the browser, and there will be bugs. <a href="https://discord.gg/UbJSJf5pb7">Join our Discord</a> to report them, ask questions and hear what is new.</p>
 
-<p align="center"><strong>What is new:</strong> the patch notes are on the title screen of the game.</p>
+<p align="center"><strong>What is new:</strong> <a href="WHATS-NEW.md">everything in 0.13.0</a>. The patch notes are also on the title screen of the game.</p>
 
 <p align="center"><img src="itch/divider.png" alt=""></p>
 
@@ -84,6 +84,6 @@
 
 <p align="center">A free game, made for fun by GraveBear.</p>
 
-<p align="center">Code written with Claude. Music made with Suno. Animal voices from public-domain and CC0 recordings.</p>
+<p align="center">Code written with Claude. Music made with Suno. Some of the sounds were made with OpenAI's audio tools, the others come from public-domain and CC0 recordings.</p>
 
 <p align="center"><strong>Content warning:</strong> hunting, blood and people on fire.</p>

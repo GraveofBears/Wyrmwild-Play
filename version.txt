@@ -1,3 +1,105 @@
+# 0.13.0 | 30 December 2026 | Old scales, new bones
+get https://graveofbears.github.io/Wyrmwild-Play/
+- All 27 dragons and their young, now in the browser too, have new bodies in their old scales, fur and colours.
+- Wings fold like wings: the skin gathers between the fingers and lies on the body, not in it.
+- Dragons open a wing to clean it, lick a lifted paw, and look to both sides before they go on.
+- They bend over their eggs, and hatchlings box when they play together. Out of the water they shake themselves dry.
+- Snakes sink to the ground while they wind themselves up to sleep.
+- The young have shorter, softer necks, and their front feet take turns when they walk.
+- Over fifty new sounds: breaths, steps, bites, water, rain and sea, hatching, and the chant of the druids.
+- The Mire Hydra strikes with one neck after another, left, right and middle, and then with all three at once.
+- Choose which hoard a companion guards, and read in your journal how each raid ended.
+- New goals for both ways of living, from a first burned roof to Kingsdread, and they no longer run out when you are old.
+- Help a raider burn a village and it shares the gold. Send a woken legend home and you learn what it dreams of.
+- Guardians are called for help more often, and people who are glad of you leave gold in your castle unasked.
+- Six new deeds, three for each side.
+- Fixed: the game could crash when breath hit a dragon in a fight. Soot, frost and acid now stay on the spot that was hit.
+
+# 0.12.1 | 30 December 2026 | Softer falls
+get https://graveofbears.github.io/Wyrmwild-Play/
+- Dragons lie down, get up and die more smoothly: no front leg jerks any more.
+- A dragon shot out of the sky lies on the ground, not a little in it.
+
+# 0.12.0 | 30 December 2026 | New dragons
+get https://graveofbears.github.io/Wyrmwild-Play/
+- In the Windows game all 27 dragons are new from nose to tail: body, scales, wings, face and every movement. So are their young.
+- Hatchlings have a body of their own: big eyes, short wings, soft round snouts. When they grow up, one body fades into the other.
+- They put their feet down where the ground is, on slopes and steps too, bend their necks to what they look at, and breathe where they look.
+- They lie down, curl up and get up again one leg after the other. Who dies in the air falls limp.
+- Jaws and claws reach for what they carry. Crowns, rings and pearls sit where they should.
+- Every dragon has a shade of its own, and a new portrait where you choose.
+- The great legends and all browser dragons keep their original shapes and movements.
+- Wind and current hold you back at the edge of the world. The open sea is calm again.
+- Cool off in rain or a drinking pool. Warm yourself near a burning tree or building.
+- Look for broken rails, rigging and torn sails on wrecks.
+
+# 0.11.0 | 29 December 2026 | Wind and fur
+get https://graveofbears.github.io/Wyrmwild-Play/
+- Flying has weight now. Height turns into speed and speed into height again. Speed costs nothing; only climbing by your own strength does.
+- Dive: wings swept back, head down, tail straight. Pull up and the speed carries you high again. Fast wings leave trails.
+- You can fly far higher than before, up over a sea of clouds.
+- Mushrooms, flowers and other small plants no longer jump into view. They fade in softly, further away.
+- Coral and kelp have left the rivers and lakes. Stones, water weed and sunken logs lie there instead.
+- Twelve real mushrooms grow in woods and meadows, from fly agarics to chanterelles. The glowing ones keep to swamp and jungle, and a corner here and there.
+- In the Windows game foxes, wild boars, red deer, great elks and hares are new from nose to tail, and so are their young. Sows, does and cows have bodies of their own.
+- A fox listens for a mouse, leaps up and comes down nose first, in the grass or in the snow.
+- Stags and moose strike with their antlers and kick with their front hooves. Hares sit up to look round, and box.
+- Tails of wolves, bears and foxes bend softly.
+- Golden animals shine like gold, and rare coats show on every kind.
+- Animals at a steep bank make up their minds: they swim, or they walk.
+- Breath tells more when dragons fight each other in the air, so those who live by it win more often.
+- A newborn finds its way round its mother, and the smoke of a hidden camp can be seen from afar.
+- Good deeds are counted for what you did. Selling a stolen egg helps nobody, and a gift counts even when everybody loves you already.
+- Keep low and press E to leave gold where you could take a gift or tribute. A feared dragon can help for nothing in the same way.
+- Hunters go home when you beat hunters. How long a place stays angry or at peace is kept in your save.
+- Freeing a castle's dragon by force, by order, in peace or by threat is remembered differently.
+- Friends need the same update to play together.
+
+# 0.10.8 | 29 December 2026 | The Last Fires
+get https://graveofbears.github.io/Wyrmwild-Play/
+- Burn every town and village in a bloodline and survivors slip away. Follow smoke to find their camps before they return to rebuild.
+- Hunters have buyers for the eggs they steal. At some castles a dragon already guards the yard. Break its bond or use your standing to set it free.
+- New deeds and journal entries remember what happened. Friends need the same version to play together.
+
+# 0.10.7 | 29 December 2026 | Blood and Bonds
+get https://graveofbears.github.io/Wyrmwild-Play/
+- Open Family in the journal. Give each companion a job, check who is hungry and follow the family tree. Orders and trust survive saving. Pack calls still bring everyone together.
+- Ask an adult to bring food home, guard a nest or hoard, patrol, return home or protect a youngster. Pick Protect young again to choose the next one.
+- Watch for familiar wild dragons returning to their dens. Some patrol, some scavenge, others remember a friendly visit. A grown youngster settling in a den can recognise you again.
+- Heavy landings scatter dust, snow and spray. Hard collisions and heavy blows carry more weight.
+- Look around old ruins for empty nests, bones and abandoned expeditions. There are unusual animals in the wild and new stories on the roads.
+- Friends need the same update to play together.
+
+# 0.10.6 | 29 December 2026 | The High Throne
+get https://graveofbears.github.io/Wyrmwild-Play/
+- Right-click the map or press X on a controller to set a compass waypoint. Pick it again to clear it. Pin a place, a member of your family or a nearby dragon. A hostile dragon leaves a last sighting when it slips away.
+- Eight more deeds for a bloodline. Bring down every town, take every castle, hold them all at once, or pull down their great halls. Keep every wild kind alive into elderhood or help one recover. Some deeds are darker.
+- At Kingsdread sit by the gold and choose Crown. Rule and shelter the realm, terrorize it for a rising levy at the risk of rebellion, or bring down the hall. Your heirs inherit your reign. The songs remember who took the chair.
+
+# 0.10.5 | 29 December 2026 | Bears
+get https://graveofbears.github.io/Wyrmwild-Play/
+- In the Windows game bears and their cubs are new from nose to tail. They sit, dig, lope, play and sleep like bears.
+- A bear gets up on its hind legs to look round, and to show itself before it goes at somebody who can bite back. Close by it strikes with both paws.
+- A dead wolf lies down now. It used to get up again.
+- Hold 4 and press 1, 2 or 3 to give one companion an order of its own: follow, hunt or stay.
+- A few wild beasts have a golden coat and yield half again as much meat. Large and golden kills stay fresh longer for the family.
+- Dragons tire less in their homeland, and each kind has its own way to strike harder from hiding, from the air or in the water.
+- Marks show who is about to strike you and where a blow came from.
+- Small caves are landmarks with a story, and your heirs still know them. Rivals come back for your hoard. Hold L after a death to read the history of your family.
+- Villagers have voices of their own when they are frightened, and villages, armies and castles each blow a different horn.
+
+# 0.10.4 | 28 December 2026 | Faster wings
+get https://graveofbears.github.io/Wyrmwild-Play/
+- Dragons fly a little faster, and much faster with Shift held.
+- Stay young as long as you like. Childhood can last from one minute to four hours: choose it beside your dragon before it hatches, or under Difficulty in the settings at any time.
+- Press Insert to fly, swim or walk on by yourself. Look round to steer. Insert again, forward or back ends it. You can choose another key in the settings. On a controller it is LB and the left stick pressed in.
+
+# 0.10.3 | 28 December 2026 | Wolves
+get https://graveofbears.github.io/Wyrmwild-Play/
+- In the Windows game wolves and their cubs are new from nose to tail: body, fur, and the way they walk, run, play, rest and howl.
+- A pack hunts one animal together. Wolves creep up on it, come from both sides, and share what they bring down.
+- Every hunting animal stays at its kill until it is full, instead of standing about beside it.
+
 # 0.10.2 | 28 December 2026 | Steadier on their feet
 get https://graveofbears.github.io/Wyrmwild-Play/
 - Lungs walk and run with their hips over their feet. The belly and the tail still wind.
