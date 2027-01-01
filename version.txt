@@ -1,3 +1,58 @@
+# 0.14.0 | 31 December 2026 | Growing up
+get https://graveofbears.github.io/Wyrmwild-Play/
+- Dragons grow up bit by bit. All 27 kinds have a juvenile look now: the head gets longer and lower, the eyes smaller, the neck and legs leaner, the wings wider, and the horns grow.
+- Fixed: a dragon almost vanished for a moment when it was half grown.
+- The Mire Hydra bites a little less hard.
+- Waking a legend is a moment now: it rises and roars, the ground shakes and the sky darkens. For as long as the battle lasts the weather is its own, and fire, ice, lightning or water comes down around you.
+- Dragons keep the distance that fits their size and yours. They bite into your hide, no longer into the middle of your back, and legends circle and strike instead of running into you.
+- Events now start near you or a short trip away, never at the other end of the island. Rescues come less often, so there is more of everything else.
+- Young dragons are no longer called to quests meant for adults.
+- The compass always shows N, E, S and W, and a cornered dragon or a raid stays marked on it, even behind you.
+- Your mother now teaches one small thing at a time: look, walk, run, jump, and find your way with the compass. K skips one, hold K to skip them all, or turn them off in the settings. What you have outgrown she leaves out.
+- Fixed: just after hatching the camera could look through your mother and the nest, and the rim of the nest hid you.
+- Legends fight back when you fly at them: they rise to meet you, turn when you race past, snap at you and breathe at you in the air.
+- Your mother steps aside when she stands right on top of you.
+- Fixed: a sleeping dragon was still told to hold E and eat what lay beside it.
+- Half grown, your mother sends you on four errands of her own. Each can be done kindly or darkly. She warns you, but she does not judge, and people and dragons remember it.
+- Seven dragons speak for the seven lands, from Oldroot in the forest to Tidecaller on the coast. Help them and they stand with you, or beat them and their land does as you say.
+- The story has two great endings now: peace between people and dragons, or the Age of Dragons, in which a village or a whole kind can be gone for good. A last council and a last battle decide it.
+- A life has some ten to fifteen hours of story, and you age more slowly once you are grown. Main stories come in their order and may lead you far; twenty new small ones only turn up in the land you are in.
+- The crown has to be kept. Every now and then somebody wants it, five of them in turn, and your heir has to win it anew. A friend on the same island can challenge you for it.
+- Every legend lies in a place of its own now: a crown of black fangs, a cathedral of ice, a sun half under the sand, a basket of roots, and four more. The seven leaders have halls you can walk into, each unlike the others.
+- The High King receives you before the throne, in a new hall: pillars and a painted vault, stained glass, fire bowls, a throne with a dragon's wings. The great doors stay shut until he sends for you; then two guards push them open. Win the crown and it is your hall.
+- Kingsdread is a real castle now: a keep, gate towers, lanes of narrow town houses, workshops and stairs. Guards stand at the gates, the walls and the keep, people and children walk the streets, and they step aside before a dragon treads on them. The other castles have grown too, with small farms around them.
+- Every land builds its own houses: thatch and timber in the green lands, clay in the desert, logs in the snow, boards on stones in the swamp, dark stone under turf in the hills.
+- The page of the book with the great ends of a life is called Your legend now. It was called Songs, and there was no music on it.
+- Four new songs: one to wander by, two to fight by, and one for the hall of the High King.
+- The great doors of Kingsdread groan, ring under a blow and burst, and horns call you in. The hall, the castle workshops, the drowned palace, the ice halls and the home of the Ember King have quiet sounds of their own, under the music.
+- Two long stories for grown dragons: one among people, one among the Cinderbacks. Their messengers come and find you, one chapter at a time, and the journal follows the story by itself if it follows nothing else.
+- At the last council only the one who wears the crown decides, and has to say it twice. Everybody else can listen and fight.
+- With several families on one island, every young dragon gets errands from its own mother, and one family can wear the crown while another holds the Ember Hollow.
+- People and dragons come back. Whoever you helped, robbed or hurt may be waiting for you a day later, to tell you what became of it. Some bring something. Some bring friends.
+- Each of the seven leaders asks for something their own land makes hard: ice that does not carry you, cliff bows, falling trees, cages, tracks in the sand, a ship among false fires.
+- Each of the twenty small quests has a little twist you can find, and you can still do it the plain way.
+- What you did before counts later: witnesses speak for you, a rival can be bought, a levy can be forgiven, and those who want your crown bring more or fewer friends because of it.
+- A new page in the book, Island history, keeps the great events of your island and who did them.
+- For those who run a server: with mode rival in server.txt every family has gold and a name of its own.
+- Losing the connection in the fight for the crown no longer costs you the crown, and a new ruler gets some peace before the next challenge.
+- You are warned before the peace between people and dragons breaks.
+- Orvath holds the Ember Hollow. Win him over, or win his seat.
+- An elder can rule: as protector or by force, over the crown at Kingsdread and over the clans. Rivals will dispute it.
+- Those you rule ask something of you now and then. Leave them waiting too long, after a warning, and taxes, guards or a clan's help stay away until you win them back.
+- You see where a choice leads before you make it: whether it is a good or a dark one, who will respect you for it and who will turn against you. It stands over the key, comes up near a story, and is in the journal.
+- In both long stories you decide with every errand: help for nothing, or hold C and name a price. The council remembers it when you ask for the crown, and you can still choose the other way there.
+- The journal shows where you stand: how much you are trusted and feared, what the next step brings, who is with you and who is against you.
+- Quests say more clearly what they want: the boy who begs for help tells you why before you answer, and nobody offers you a way that is already closed.
+- Six old ruins for grown dragons: two old shelters and a fortress to claim by the volcano, one in the swamp, one in the jungle, and dry waterworks in the desert that can run again.
+- The map tells what each treasure is said to give.
+
+# 0.13.1 | 30 December 2026 | Three heads, one meal
+get https://graveofbears.github.io/Wyrmwild-Play/
+- The three heads of the Mire Hydra bite the same spot, and one goes back smoothly while the next is on its way: left, right, middle, all three.
+- All its heads eat and drink. The outer necks are a little shorter and lean in to the middle one.
+- Hatchlings are a little smaller, and grow into their old size.
+- Fixed: in the browser the game could stutter for a while after a pause.
+
 # 0.13.0 | 30 December 2026 | Old scales, new bones
 get https://graveofbears.github.io/Wyrmwild-Play/
 - All 27 dragons and their young, now in the browser too, have new bodies in their old scales, fur and colours.

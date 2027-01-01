@@ -8,7 +8,7 @@
 
 <p align="center">Hatch small, hungry and on everyone's menu. Hunt, grow, fly and burn your way up through a huge wild world that fights back.</p>
 
-<p align="center"><img src="itch/gameplay.gif" alt="A dragon flies over a lake, an ice legend wakes among crystals, and a dragon breathes fire on a village"></p>
+<p align="center"><img src="itch/gameplay.gif" alt="A dragon flies over a lake, an ice legend wakes in its hall of ice, and dragons breathe fire on a castle and a village"></p>
 
 <p align="center"><picture><source media="(prefers-color-scheme: light)" srcset="itch/light_title_grow.png"><img src="itch/title_grow.png" alt="Grow up dangerous"></picture></p>
 
@@ -76,7 +76,7 @@
 
 <p align="center"><strong>Still in development:</strong> graphics are reduced in the browser, and there will be bugs. <a href="https://discord.gg/UbJSJf5pb7">Join our Discord</a> to report them, ask questions and hear what is new.</p>
 
-<p align="center"><strong>What is new:</strong> <a href="WHATS-NEW.md">everything in 0.13.0</a>. The patch notes are also on the title screen of the game.</p>
+<p align="center"><strong>What is new:</strong> <a href="WHATS-NEW.md">everything in 0.14.0</a>. The patch notes are also on the title screen of the game.</p>
 
 <p align="center"><img src="itch/divider.png" alt=""></p>
 
