@@ -1,3 +1,22 @@
+# What is new in Wyrmdread 0.16.1
+
+Smooth waters, for the browser version. [Play now](https://graveofbears.github.io/Wyrmwild-Play/)
+
+## Reported by players, and fixed
+- Swimming along the bottom of the sea is smooth. Your dragon no longer folds up with its head in the sand.
+- On steep hills dragons look along the slope, the little ones too.
+- Born on the island of a friend, you can see your mother and yourself again.
+- Coral grows in the sea alone. Rivers have stones, water weed and sunken logs.
+- "Heard lately" in the journal always has room to be read.
+
+## New
+- Water splashes like water, and foam stays on the waves for a while.
+- What you have chosen to follow stays chosen when your mother sends you out, and the game says what to do next when a story moves on.
+- The journal shows your lesson first while you are small. Where you only help another family, it says who decides.
+- Less is said at once while you are small.
+
+To play together, everybody needs this version.
+
 # What is new in Wyrmdread 0.16.0
 
 Everything since 0.14.0, for the browser version. [Play now](https://graveofbears.github.io/Wyrmwild-Play/)

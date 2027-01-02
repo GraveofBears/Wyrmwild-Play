@@ -1,3 +1,16 @@
+# 0.16.1 | 1 January 2027 | Smooth waters
+get https://graveofbears.github.io/Wyrmwild-Play/
+- Swimming along the bottom of the sea is smooth now: your dragon levels out over the sand and follows its slopes, and no longer folds up with its head in the ground. In a dive the tail streams behind the body.
+- On steep hills your dragon looks along the slope. Its neck bends back far less on the way down, and its jaws no longer scrape the ground.
+- Water splashes like water: a crown of it where you fall in, a column when the hole closes, and foam that stays on the sea for a while.
+- Coral, sponges and kelp grow in the sea alone. Rivers that run into it have stones, water weed and sunken logs all the way down now.
+- Born on the island of a friend or on a server, you can see your mother and yourself again. Both were invisible until you could walk.
+- The journal says more clearly what is whose: your lesson comes first while you are small, stories of other families stand apart, and where you only help it says who decides.
+- What you have chosen to follow stays chosen when your mother sends you out. When a story moves on, the line at the edge of the screen says what to do next.
+- While you are small less is said at once: your mother's small hints wait for a quiet moment, and answers from your brothers and sisters are not repeated over and over.
+- The young are no longer sent to places where they cannot do anything yet.
+- In the journal "Heard lately" always has room to be read, however long the story above it is. A long story can be scrolled.
+
 # 0.16.0 | 1 January 2027 | A realm of your own
 get https://graveofbears.github.io/Wyrmwild-Play/
 - Catching a rabbit from the air is easy now: fly low towards it and click. Your dragon swoops down and takes it, and no longer just kills it and flies on.
